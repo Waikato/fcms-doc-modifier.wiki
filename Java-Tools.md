@@ -19,3 +19,10 @@
 * Change the `horizontal` position, if necessary (starts at the left)
 * Check `Strip path` if you don't want the path to be part of the overlay
 * Check `Strip extension` if you don't want the file extension to be part of the overlay
+
+## Scripted PDF Overlay (GUI)
+Uses a Groovy script to generate PDFs based on the provided template. For each row in the provided CSV spreadsheet (header row used as key names) a PDF is generated, with the row values being passed to the Groovy script. The Groovy script must implement the `nz.ac.waikato.cms.doc.ScriptedPDFOverlayProcessor` interface.
+* Select the `PDF template`
+* Select the `CSV Spreadsheet`  with the parameters
+* Select the `Groovy script` that processes the data
+* Select the `Output directory` for the generated PDFs
