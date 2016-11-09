@@ -26,3 +26,7 @@ Uses a Groovy script to generate PDFs based on the provided template. For each r
 * Select the `CSV Spreadsheet`  with the parameters
 * Select the `Groovy script` that processes the data
 * Select the `Output directory` for the generated PDFs
+
+Here are some example files:
+
+https://github.com/Waikato/fcms-doc-modifier/tree/master/java/src/main/resources/nz/ac/waikato/cms/examples
